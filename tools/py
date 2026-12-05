@@ -1,0 +1,8 @@
+#!/bin/sh
+# Run the project interpreter: .venv/bin/python if present, else the system python3.
+# Create the venv first (see README):  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+if [ -x "$ROOT/.venv/bin/python" ]; then
+    exec "$ROOT/.venv/bin/python" "$@"
+fi
+exec python3 "$@"

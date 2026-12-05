@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+opencv-python-headless>=4.8
+skia-python>=100.0
+numba>=0.58
+imageio-ffmpeg>=0.4.9
